@@ -1,0 +1,6 @@
+{
+  "name": "BijliAI — Odisha Electricity Grievance Intelligence",
+  "description": "AI-powered consumer grievance intelligence, power alerts, and notice board platform for electricity services in Odisha, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
